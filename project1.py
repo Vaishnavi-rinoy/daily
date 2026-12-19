@@ -1,0 +1,8 @@
+x1=int(input("enter the first number: "))
+x2=int(input("enter the second number: "))
+print("the sum of two numbers is:", x1 + x2)
+print("the difference of two numbers is:",x1 - x2)
+print("product of two numbeers is: ",x1 * x2 )
+print("the division of two numbers is: ",x1 / x2)
+print("the average of two values is: ",(x1 + x2)/2)
+print("the remainder of two values is: ",x1 % x2)
